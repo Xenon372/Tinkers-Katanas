@@ -17,7 +17,7 @@
 	  "large": [ "tinkers_katanas:item/tool/muramasa/large/modifiers/" ]
   },
   "large": true,
-  "large_offset": [2, 0],
+  "large_offset": [3, -2],
   "parts": [
     { "name": "blade",   "index": 0 },
     { "name": "spine", "index": 1 },
